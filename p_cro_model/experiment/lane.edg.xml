@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<edges xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/edges_file.xsd">
+    <edge id="forward" from="east" to="west" numLanes="2" speed="13.89"/>
+    <edge id="forward" from="east" to="west" numLanes="2" speed="13.89"/>
+</edges>
