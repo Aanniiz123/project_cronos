@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<edges xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/edges_file.xsd">
+    <!-- Incoming approaches (sidewalks enable zebra crossings + walking areas) -->
+    <edge id="n_in" from="N" to="J" priority="78" numLanes="2" speed="13.89" spreadType="center" sidewalkWidth="3.00"/>
+    <edge id="s_in" from="S" to="J" priority="78" numLanes="2" speed="13.89" spreadType="center" sidewalkWidth="3.00"/>
+    <edge id="e_in" from="E" to="J" priority="78" numLanes="2" speed="13.89" spreadType="center" sidewalkWidth="3.00"/>
+    <edge id="w_in" from="W" to="J" priority="78" numLanes="2" speed="13.89" spreadType="center" sidewalkWidth="3.00"/>
+
+    <!-- Outgoing approaches -->
+    <edge id="n_out" from="J" to="N" priority="78" numLanes="2" speed="13.89" spreadType="center" sidewalkWidth="3.00"/>
+    <edge id="s_out" from="J" to="S" priority="78" numLanes="2" speed="13.89" spreadType="center" sidewalkWidth="3.00"/>
+    <edge id="e_out" from="J" to="E" priority="78" numLanes="2" speed="13.89" spreadType="center" sidewalkWidth="3.00"/>
+    <edge id="w_out" from="J" to="W" priority="78" numLanes="2" speed="13.89" spreadType="center" sidewalkWidth="3.00"/>
+</edges>

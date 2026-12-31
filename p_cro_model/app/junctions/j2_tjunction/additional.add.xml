@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<additional xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+            xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/additional_file.xsd">
+    <e1Detector id="det_n_in_1" lane="n_in_1" pos="-20" freq="30" file="detectors.xml" friendlyPos="true"/>
+    <e1Detector id="det_n_in_2" lane="n_in_2" pos="-20" freq="30" file="detectors.xml" friendlyPos="true"/>
+    <e1Detector id="det_s_in_1" lane="s_in_1" pos="-20" freq="30" file="detectors.xml" friendlyPos="true"/>
+    <e1Detector id="det_s_in_2" lane="s_in_2" pos="-20" freq="30" file="detectors.xml" friendlyPos="true"/>
+    <e1Detector id="det_w_in_1" lane="w_in_1" pos="-20" freq="30" file="detectors.xml" friendlyPos="true"/>
+    <e1Detector id="det_w_in_2" lane="w_in_2" pos="-20" freq="30" file="detectors.xml" friendlyPos="true"/>
+</additional>

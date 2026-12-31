@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<routes xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/routes_file.xsd">
+    <vType id="car" vClass="passenger" accel="2.6" decel="4.5" length="5.0" minGap="2.5" maxSpeed="13.89"/>
+    <vType id="bus" vClass="bus" accel="1.2" decel="4.0" length="12.0" minGap="3.0" maxSpeed="11.11"/>
+    <vType id="pedestrian" vClass="pedestrian" width="0.5" length="0.3" minGap="0.25" maxSpeed="1.4"/>
+
+    <route id="n_s" edges="n_in s_out"/>
+    <route id="n_w" edges="n_in w_out"/>
+    <route id="s_n" edges="s_in n_out"/>
+    <route id="s_w" edges="s_in w_out"/>
+    <route id="w_n" edges="w_in n_out"/>
+    <route id="w_s" edges="w_in s_out"/>
+
+    <flow id="car_ns" type="car" route="n_s" begin="0" end="240" vehsPerHour="400"/>
+    <flow id="car_sn" type="car" route="s_n" begin="0" end="240" vehsPerHour="400"/>
+    <flow id="car_ws" type="car" route="w_s" begin="0" end="240" vehsPerHour="220"/>
+    <personFlow id="ped_ns" type="pedestrian" begin="0" end="240" period="6">
+        <walk from="n_in" to="s_out"/>
+    </personFlow>
+    <personFlow id="ped_sn" type="pedestrian" begin="1" end="240" period="7">
+        <walk from="s_in" to="n_out"/>
+    </personFlow>
+    <flow id="car_wn" type="car" route="w_n" begin="2" end="240" vehsPerHour="180"/>
+    <personFlow id="ped_ws" type="pedestrian" begin="2" end="240" period="9">
+        <walk from="w_in" to="s_out"/>
+    </personFlow>
+    <personFlow id="ped_nw" type="pedestrian" begin="3" end="240" period="9">
+        <walk from="n_in" to="w_out"/>
+    </personFlow>
+    <flow id="car_nw" type="car" route="n_w" begin="4" end="240" vehsPerHour="120"/>
+    <flow id="bus_sn" type="bus" route="s_n" begin="15" end="240" period="80"/>
+</routes>

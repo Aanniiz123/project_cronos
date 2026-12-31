@@ -176,3 +176,7 @@ poetry.toml
 pyrightconfig.json
 
 # End of https://www.toptal.com/developers/gitignore/api/python
+
+# Simulation outputs
+app/data/**/*.csv
+app/junctions/**/detectors.xml
