@@ -8,7 +8,7 @@
     </input>
     <time>
         <begin value="0"/>
-        <end value="300"/>
+        <end value="600"/>
         <step-length value="1"/>
     </time>
     <processing>
